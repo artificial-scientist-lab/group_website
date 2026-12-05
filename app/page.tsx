@@ -1505,7 +1505,7 @@ const newsItems: NewsItem[] = [
     content: (
       <>
         Welcome Harsh Solanki to the Artificial Scientist Lab as a PhD student! Harsh will
-        explore the mysteries of gravity with machine learning. Much success with your PhD!
+        explore how to ask new questions to the universe. Much success with your PhD!
       </>
     ),
   },
