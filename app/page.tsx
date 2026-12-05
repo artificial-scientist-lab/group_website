@@ -182,6 +182,18 @@ const teamMembers: TeamMember[] = [
     links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/pontus-lindgren" }],
   },
   {
+    name: "Harsh Solanki",
+    role: "PhD student",
+    focus:
+      "I am exploring the mysteries of gravity with machine learning, while trying to make sense of a universe that refuses to be simple. Beyond science, I’m equally fascinated by complex guitar riffs, heavy breakdowns, and all things metal.",
+    image: "/team/harsh-solanki.webp",
+    links: [
+      { label: "LinkedIn", href: "https://www.linkedin.com/in/harshsolanki8111/" },
+      { label: "GitHub", href: "https://github.com/harsh-c0ds" },
+      { label: "X", href: "https://x.com/HarshGrav" },
+    ],
+  },
+  {
     name: "Carlo Wenig",
     role: "PhD student",
     focus: "Excited to explore how differentiable simulators and AI optimization methods can help discover new applications for electron beams in science and technology.",
@@ -205,6 +217,14 @@ const teamMembers: TeamMember[] = [
       "I am interested in bringing a computer science perspective to exciting problems in other areas of research. In my free time I enjoy bouldering, growing and taking care of interesting plants, reading and playing video and board games.",
     image: "/team/hanna-knecht.jpg",
     links: [],
+  },
+  {
+    name: "Ziyang Liu",
+    role: "Bachelor student",
+    focus:
+      "I'm interested in how AI can support scientific research. In my free time, I like playing tennis, traveling, meeting new people and listening to music.",
+    image: "/team/ziyang-liu.webp",
+    links: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/ziyang-liu-cn/" }],
   },
   {
     name: "Laurin Sefa",
@@ -1480,6 +1500,15 @@ const newsDateSortValue = (date: string) => {
 };
 
 const newsItems: NewsItem[] = [
+  {
+    date: "01.12.2026",
+    content: (
+      <>
+        Welcome Harsh Solanki to the Artificial Scientist Lab as a PhD student! Harsh will
+        explore the mysteries of gravity with machine learning. Much success with your PhD!
+      </>
+    ),
+  },
   {
     date: "20.11.2026",
     content: (
