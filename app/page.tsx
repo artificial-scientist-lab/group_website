@@ -470,6 +470,13 @@ const groupPhotos: GroupPhoto[] = [
 const publications: Paper[] = [
   {
     date: "2026",
+    publishedOn: "2026-12-14",
+    title: "Automated discovery of quantum-enhanced telescopes",
+    venue: "arXiv:2612.22914",
+    href: "https://arxiv.org/abs/2612.22914",
+  },
+  {
+    date: "2026",
     publishedOn: "2026-11-19",
     title: "A Tensor-Algebraic No-Go Theorem for High-Dimensional Photonic Greenberger-Horne-Zeilinger States Discovered with AlphaProof Nexus",
     venue: "arXiv:2611.26300",
@@ -842,6 +849,7 @@ const publicationsByYear = [...publications]
   }, []);
 
 const publicationAuthorsByTitle: Record<string, string> = {
+  "Automated discovery of quantum-enhanced telescopes": "Arlt, Krenn, Gu",
   "A Tensor-Algebraic No-Go Theorem for High-Dimensional Photonic Greenberger-Horne-Zeilinger States Discovered with AlphaProof Nexus": "Krenn, Firsching, Tsoukalas, Gajjala, Gu, Chaudhuri",
   "esQueranto: Differentiable Structured Quantum Light for Automated Scientific Discovery": "Armezzani, Jaouni, Lindgren, Arlt, Krenn, Gu",
   "Photonic realization of a subgraph extraction in a quantum random network": "Xia, Gu, Wang, Chen, Krenn, Lu, Zhu, Ma",
