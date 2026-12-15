@@ -1501,6 +1501,52 @@ const newsDateSortValue = (date: string) => {
 
 const newsItems: NewsItem[] = [
   {
+    date: "15.12.2026",
+    content: (
+      <>
+        <span className="block">
+          New preprint:{" "}
+          <a
+            href="https://arxiv.org/abs/2612.22914"
+            target="_blank"
+            rel="noreferrer"
+            className="challenge-inline-link"
+          >
+            <strong>Automated discovery of quantum-enhanced telescopes</strong>
+          </a>
+          .
+        </span>
+        <span className="mt-3 block">
+          The diameter of a telescope’s aperture limits how much detail it can resolve. When we
+          combine the light from two telescopes using interferometry, the farther apart they
+          are, the finer the details we can resolve. Their separation can be many times the
+          diameter of either aperture, but we lose photons when we transmit light over long
+          distances. Quantum technology can help. Which quantum resources work best?
+        </span>
+        <span className="mt-3 block">
+          Our AI found new designs, and it took us quite a bit of work to understand what the
+          machine was showing us. By placing <strong>local squeezers</strong> just before the
+          detectors, we can learn about the relative phase of the starlight even from events
+          we would otherwise discard. When the two telescopes share a single auxiliary photon,
+          passive measurements can extract at most 50% of the available phase information per
+          received stellar photon. Under ideal conditions, our design reaches 72.1%.
+        </span>
+        <span className="mt-3 block">
+          This is another example of how the{" "}
+          <a
+            href="https://www.nature.com/articles/s41586-026-10898-6"
+            target="_blank"
+            rel="noreferrer"
+            className="challenge-inline-link"
+          >
+            automated discovery of physics experiments
+          </a>{" "}
+          can lead us to physical principles we can understand.
+        </span>
+      </>
+    ),
+  },
+  {
     date: "01.12.2026",
     content: (
       <>
