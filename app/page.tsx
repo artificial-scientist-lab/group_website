@@ -127,16 +127,6 @@ const teamMembers: TeamMember[] = [
     links: [],
   },
   {
-    name: "Sören Arlt",
-    role: "PhD student",
-    focus: "I enjoy thinking about computer-inspired physics and other interesting things. I like going on adventures in nature as well as learning new skills (some can be useful, one is riding a unicycle).",
-    image: "/team/soeren-arlt.jpeg",
-    links: [
-      { label: "GitHub", href: "https://github.com/soerenarlt" },
-      { label: "X", href: "https://twitter.com/soerenarlt" },
-    ],
-  },
-  {
     name: "Soham Basu",
     role: "PhD student",
     focus:
@@ -263,6 +253,23 @@ const teamMembers: TeamMember[] = [
 ];
 
 const alumniMembers: AlumniMember[] = [
+  {
+    name: "Sören Arlt",
+    role: "PhD student",
+    period: "September 2021 - November 2026",
+    leftAt: "2026-11",
+    current: "Currently: Co-founder and CTO of Feyer",
+    links: [
+      { label: "Feyer", href: "https://feyer.ai/" },
+      { label: "GitHub", href: "https://github.com/soerenarlt" },
+      { label: "X", href: "https://twitter.com/soerenarlt" },
+    ],
+    thesis: {
+      title: "Computer-Inspired Physics",
+      href: "/theses/soeren-arlt-phd-thesis.pdf",
+      downloadName: "soeren-arlt-phd-thesis.pdf",
+    },
+  },
   {
     name: "Jonathan Klimesch",
     role: "Master and PhD student",
